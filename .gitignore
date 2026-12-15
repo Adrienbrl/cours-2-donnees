@@ -1,0 +1,13 @@
+# Environnement virtuel : recréable avec "uv sync"
+.venv/
+
+# Fichiers temporaires de Python et de Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets : ne jamais les partager
+.env
+
+# Fichiers système du Mac
+.DS_Store
