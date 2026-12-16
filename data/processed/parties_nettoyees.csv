@@ -1,0 +1,151 @@
+partie_id,date,champion,role,mode,victoire,kills,deaths,assists,sbires,golds,duree_min,kda,golds_par_min,grosse_partie,resultat,mois
+1,2026-07-01,Lux,Mid,Normale,False,3,3,10,279.0,16078.0,38,4.33,423.1,False,Défaite,7
+2,2026-07-02,Lee Sin,Jungle,Normale,True,4,0,12,149.0,14027.0,32,16.0,438.3,False,Victoire,7
+3,2026-07-02,Vi,Jungle,Normale,False,6,3,9,195.0,19189.0,39,5.0,492.0,False,Défaite,7
+4,2026-07-03,Thresh,Support,Normale,False,0,6,8,50.0,15340.0,38,1.33,403.7,False,Défaite,7
+5,2026-07-03,Thresh,Support,Normale,True,0,6,17,44.0,11975.0,27,2.83,443.5,False,Victoire,7
+6,2026-07-05,Caitlyn,ADC,Classée,False,15,6,9,194.0,16981.0,31,4.0,547.8,True,Défaite,7
+7,2026-07-06,Caitlyn,ADC,Classée,False,7,2,14,203.0,17943.0,36,10.5,498.4,False,Défaite,7
+8,2026-07-06,Darius,Top,Normale,False,4,7,4,265.0,12932.0,33,1.14,391.9,False,Défaite,7
+9,2026-07-07,Darius,Top,Normale,False,12,10,5,185.0,14293.0,26,1.7,549.7,True,Défaite,7
+10,2026-07-08,Jinx,ADC,Classée,False,0,0,3,194.0,10337.0,26,3.0,397.6,False,Défaite,7
+11,2026-07-10,Thresh,Support,Classée,False,2,8,20,47.0,12576.0,24,2.75,524.0,False,Défaite,7
+12,2026-07-11,Caitlyn,ADC,Classée,False,10,7,13,156.0,15145.0,27,3.29,560.9,True,Défaite,7
+13,2026-07-13,Lux,Mid,Classée,True,15,1,11,195.0,17440.0,31,26.0,562.6,True,Victoire,7
+14,2026-07-14,Ahri,Mid,Classée,False,0,7,10,142.0,9305.0,20,1.43,465.2,False,Défaite,7
+15,2026-07-14,Lux,Mid,Normale,True,8,10,13,140.0,10494.0,19,2.1,552.3,False,Victoire,7
+16,2026-07-16,Garen,Top,Normale,False,4,8,4,276.0,15352.0,40,1.0,383.8,False,Défaite,7
+17,2026-07-18,Lux,Mid,Normale,True,5,2,13,306.0,17986.0,39,9.0,461.2,False,Victoire,7
+18,2026-07-19,Lee Sin,Jungle,Normale,True,7,0,4,126.0,10658.0,24,11.0,444.1,False,Victoire,7
+19,2026-07-20,Thresh,Support,Classée,True,4,8,16,58.0,9551.0,18,2.5,530.6,False,Victoire,7
+20,2026-07-20,Caitlyn,ADC,Normale,True,5,2,10,254.0,15984.0,36,7.5,444.0,False,Victoire,7
+21,2026-07-22,Yasuo,Mid,Classée,True,12,0,4,192.0,16176.0,35,16.0,462.2,True,Victoire,7
+22,2026-07-22,Jinx,ADC,Classée,True,0,2,11,233.0,14542.0,33,5.5,440.7,False,Victoire,7
+23,2026-07-22,Yasuo,Mid,Classée,True,8,6,9,202.0,14355.0,30,2.83,478.5,False,Victoire,7
+24,2026-07-23,Yasuo,Mid,Normale,True,13,4,8,199.0,17292.0,33,5.25,524.0,True,Victoire,7
+25,2026-07-25,Lee Sin,Jungle,Classée,False,4,3,3,134.0,10150.0,21,2.33,483.3,False,Défaite,7
+26,2026-07-26,Caitlyn,ADC,Classée,True,11,2,6,129.0,10887.0,18,8.5,604.8,True,Victoire,7
+27,2026-07-26,Garen,Top,Classée,True,6,9,5,251.0,16061.0,35,1.22,458.9,False,Victoire,7
+28,2026-07-27,Ahri,Mid,Normale,True,3,10,1,178.0,10105.0,23,0.4,439.3,False,Victoire,7
+29,2026-07-27,Caitlyn,ADC,Classée,True,2,4,6,215.0,14029.0,36,2.0,389.7,False,Victoire,7
+30,2026-07-28,Jinx,ADC,Classée,False,3,3,1,122.0,7450.0,19,1.33,392.1,False,Défaite,7
+31,2026-07-29,Lux,Mid,Normale,False,1,6,6,270.0,15208.0,37,1.17,411.0,False,Défaite,7
+32,2026-07-29,Darius,Top,Normale,False,8,6,5,325.0,17120.0,39,2.17,439.0,False,Défaite,7
+33,2026-07-30,Thresh,Support,Classée,True,2,5,9,34.0,17644.0,40,2.2,441.1,False,Victoire,7
+34,2026-07-30,Caitlyn,ADC,Classée,True,1,1,3,176.0,8835.0,24,4.0,368.1,False,Victoire,7
+35,2026-07-31,Garen,Top,Classée,True,13,9,3,118.0,10822.0,18,1.78,601.2,True,Victoire,7
+36,2026-08-01,Darius,Top,Classée,False,0,10,12,190.0,10445.0,23,1.2,454.1,False,Défaite,8
+37,2026-08-02,Lee Sin,Jungle,Classée,True,1,4,11,98.0,7987.0,18,3.0,443.7,False,Victoire,8
+38,2026-08-04,Ahri,Mid,Classée,True,1,10,14,293.0,15149.0,35,1.5,432.8,False,Victoire,8
+39,2026-08-06,Lee Sin,Jungle,Classée,False,11,0,13,122.0,11934.0,19,24.0,628.1,True,Défaite,8
+40,2026-08-08,Thresh,Support,Normale,True,2,4,23,32.0,17797.0,40,6.25,444.9,False,Victoire,8
+41,2026-08-09,Jinx,ADC,Normale,False,15,10,10,225.0,17748.0,35,2.5,507.1,True,Défaite,8
+42,2026-08-10,Thresh,Support,Classée,True,3,1,11,20.0,14355.0,34,14.0,422.2,False,Victoire,8
+43,2026-08-11,Ahri,Mid,Classée,False,6,9,5,129.0,9887.0,18,1.22,549.3,False,Défaite,8
+44,2026-08-13,Vi,Jungle,Classée,True,2,1,5,202.0,13440.0,34,7.0,395.3,False,Victoire,8
+45,2026-08-13,Lee Sin,Jungle,Classée,True,5,4,11,116.0,10687.0,23,4.0,464.7,False,Victoire,8
+46,2026-08-13,Vi,Jungle,Inconnu,False,6,8,5,184.0,12712.0,31,1.38,410.1,False,Défaite,8
+47,2026-08-13,Yasuo,Mid,Classée,True,0,5,2,224.0,12121.0,34,0.4,356.5,False,Victoire,8
+48,2026-08-15,Lux,Mid,Classée,True,15,1,14,192.0,15604.0,28,29.0,557.3,True,Victoire,8
+49,2026-08-16,Garen,Top,Classée,True,15,1,9,232.0,18931.0,33,24.0,573.7,True,Victoire,8
+50,2026-08-17,Thresh,Support,Classée,True,0,2,21,192.0,9597.0,20,10.5,479.8,False,Victoire,8
+51,2026-08-17,Lux,Mid,Normale,True,10,5,12,261.0,17543.0,35,4.4,501.2,True,Victoire,8
+52,2026-08-17,Lee Sin,Jungle,Classée,True,6,5,9,246.0,18203.0,40,3.0,455.1,False,Victoire,8
+53,2026-08-18,Lee Sin,Jungle,Classée,False,5,5,16,146.0,14393.0,31,4.2,464.3,False,Défaite,8
+54,2026-08-19,Ahri,Mid,Classée,True,10,2,9,195.0,12932.0,25,9.5,517.3,True,Victoire,8
+55,2026-08-20,Jinx,ADC,Normale,False,10,10,7,260.0,19485.0,40,1.7,487.1,True,Défaite,8
+56,2026-08-22,Caitlyn,ADC,Normale,True,10,0,7,222.0,13437.0,29,17.0,463.3,True,Victoire,8
+57,2026-08-23,Ahri,Mid,Inconnu,True,13,7,14,310.0,19278.0,38,3.86,507.3,True,Victoire,8
+58,2026-08-23,Garen,Top,Inconnu,False,0,3,13,192.0,11497.0,28,4.33,410.6,False,Défaite,8
+59,2026-08-23,Caitlyn,ADC,Classée,False,0,1,3,227.0,12601.0,35,3.0,360.0,False,Défaite,8
+60,2026-08-25,Darius,Top,Classée,True,13,8,11,145.0,12059.0,20,3.0,603.0,True,Victoire,8
+61,2026-08-26,Ahri,Mid,Normale,True,7,7,11,307.0,18217.0,41,2.57,444.3,False,Victoire,8
+62,2026-08-27,Lux,Mid,Classée,False,1,10,8,153.0,14355.0,26,0.9,552.1,False,Défaite,8
+63,2026-08-28,Yasuo,Mid,Classée,False,12,4,4,246.0,17793.0,34,4.0,523.3,True,Défaite,8
+64,2026-08-30,Darius,Top,Classée,False,2,8,9,240.0,14023.0,33,1.38,424.9,False,Défaite,8
+65,2026-08-31,Yasuo,Mid,Normale,False,8,8,9,186.0,12375.0,23,2.12,538.0,False,Défaite,8
+66,2026-08-31,Ahri,Mid,Classée,False,13,8,14,169.0,14609.0,24,3.38,608.7,True,Défaite,8
+67,2026-09-01,Lee Sin,Jungle,Normale,False,9,5,8,142.0,11696.0,22,3.4,531.6,False,Défaite,9
+68,2026-09-03,Yasuo,Mid,Normale,False,4,2,3,276.0,14355.0,35,3.5,410.1,False,Défaite,9
+69,2026-09-03,Lux,Mid,Classée,True,4,4,9,192.0,10134.0,23,3.25,440.6,False,Victoire,9
+70,2026-09-03,Lee Sin,Jungle,Classée,True,11,9,10,196.0,17401.0,31,2.33,561.3,True,Victoire,9
+71,2026-09-05,Jinx,ADC,Normale,True,14,10,12,134.0,13860.0,20,2.6,693.0,True,Victoire,9
+72,2026-09-07,Ahri,Mid,Classée,False,3,5,10,152.0,9564.0,19,2.6,503.4,False,Défaite,9
+73,2026-09-08,Lee Sin,Jungle,Classée,True,4,1,9,198.0,14110.0,34,13.0,415.0,False,Victoire,9
+74,2026-09-08,Yasuo,Mid,Normale,True,11,2,9,203.0,13211.0,24,10.0,550.5,True,Victoire,9
+75,2026-09-09,Darius,Top,Classée,True,14,8,10,263.0,20945.0,38,3.0,551.2,True,Victoire,9
+76,2026-09-09,Ahri,Mid,Classée,False,5,1,3,177.0,12561.0,29,8.0,433.1,False,Défaite,9
+77,2026-09-10,Ahri,Mid,Classée,True,8,4,12,250.0,16412.0,38,5.0,431.9,False,Victoire,9
+78,2026-09-11,Vi,Jungle,Normale,True,2,2,11,108.0,9890.0,22,6.5,449.5,False,Victoire,9
+79,2026-09-13,Ahri,Mid,Normale,False,8,10,2,192.0,12751.0,28,1.0,455.4,False,Défaite,9
+80,2026-09-15,Vi,Jungle,Classée,False,5,0,4,147.0,10724.0,26,9.0,412.5,False,Défaite,9
+81,2026-09-17,Ahri,Mid,Normale,True,15,8,1,190.0,16097.0,32,2.0,503.0,True,Victoire,9
+82,2026-09-18,Ahri,Mid,Normale,True,0,0,12,218.0,14355.0,26,12.0,552.1,False,Victoire,9
+83,2026-09-19,Darius,Top,Classée,True,7,5,12,270.0,16480.0,33,3.8,499.4,False,Victoire,9
+84,2026-09-21,Thresh,Support,Classée,True,0,8,13,53.0,12304.0,31,1.62,396.9,False,Victoire,9
+85,2026-09-21,Garen,Top,Normale,False,15,8,1,209.0,14355.0,30,2.0,478.5,True,Défaite,9
+86,2026-09-23,Jinx,ADC,Classée,False,7,8,6,170.0,12779.0,27,1.62,473.3,False,Défaite,9
+87,2026-09-23,Jinx,ADC,Normale,False,3,9,6,182.0,10424.0,23,1.0,453.2,False,Défaite,9
+88,2026-09-24,Jinx,ADC,Classée,False,13,6,1,130.0,11046.0,21,2.33,526.0,True,Défaite,9
+89,2026-09-24,Caitlyn,ADC,Classée,False,8,2,1,123.0,10635.0,20,4.5,531.8,False,Défaite,9
+90,2026-09-26,Ahri,Mid,Normale,False,1,5,12,241.0,16280.0,35,2.6,465.1,False,Défaite,9
+91,2026-09-26,Thresh,Support,Classée,True,3,1,15,20.0,15815.0,38,18.0,416.2,False,Victoire,9
+92,2026-09-26,Ahri,Mid,Normale,False,1,7,5,217.0,15836.0,38,0.86,416.7,False,Défaite,9
+93,2026-09-28,Garen,Top,Normale,False,7,7,14,198.0,16438.0,35,3.0,469.7,False,Défaite,9
+94,2026-09-29,Ahri,Mid,Classée,True,13,6,9,103.0,12013.0,18,3.67,667.4,True,Victoire,9
+95,2026-09-29,Yasuo,Mid,Classée,False,10,6,5,287.0,16826.0,34,2.5,494.9,True,Défaite,9
+96,2026-09-29,Jinx,ADC,Classée,True,7,7,14,272.0,17884.0,36,3.0,496.8,False,Victoire,9
+97,2026-09-30,Caitlyn,ADC,Classée,True,12,1,12,125.0,11658.0,18,24.0,647.7,True,Victoire,9
+98,2026-10-02,Thresh,Support,Classée,False,4,1,14,30.0,16836.0,41,18.0,410.6,False,Défaite,10
+99,2026-10-03,Garen,Top,Normale,True,5,4,12,276.0,19223.0,39,4.25,492.9,False,Victoire,10
+100,2026-10-03,Darius,Top,Normale,False,7,10,8,162.0,10290.0,21,1.5,490.0,False,Défaite,10
+101,2026-10-04,Ahri,Mid,Classée,True,9,2,7,149.0,9512.0,18,8.0,528.4,False,Victoire,10
+102,2026-10-04,Jinx,ADC,Classée,True,3,1,4,255.0,13218.0,32,7.0,413.1,False,Victoire,10
+103,2026-10-05,Thresh,Support,Normale,True,3,5,14,43.0,19235.0,42,3.4,458.0,False,Victoire,10
+104,2026-10-06,Thresh,Support,Classée,False,4,9,6,28.0,9253.0,21,1.11,440.6,False,Défaite,10
+105,2026-10-07,Yasuo,Mid,Classée,False,3,3,7,135.0,10023.0,23,3.33,435.8,False,Défaite,10
+106,2026-10-07,Garen,Top,Classée,True,12,4,6,283.0,17294.0,35,4.5,494.1,True,Victoire,10
+107,2026-10-08,Ahri,Mid,Normale,True,9,2,14,162.0,13553.0,24,11.5,564.7,False,Victoire,10
+108,2026-10-09,Garen,Top,Classée,True,9,0,13,269.0,17593.0,37,22.0,475.5,False,Victoire,10
+109,2026-10-10,Yasuo,Mid,Normale,False,9,10,14,284.0,17148.0,34,2.3,504.4,False,Défaite,10
+110,2026-10-11,Lee Sin,Jungle,Normale,False,1,6,11,133.0,11271.0,25,2.0,450.8,False,Défaite,10
+111,2026-10-11,Caitlyn,ADC,Normale,True,0,1,4,178.0,11330.0,29,4.0,390.7,False,Victoire,10
+112,2026-10-11,Jinx,ADC,Classée,False,0,8,2,244.0,10115.0,29,0.25,348.8,False,Défaite,10
+113,2026-10-12,Garen,Top,Normale,True,3,6,4,245.0,16989.0,38,1.17,447.1,False,Victoire,10
+114,2026-10-12,Lee Sin,Jungle,Classée,True,11,6,4,185.0,16720.0,32,2.5,522.5,True,Victoire,10
+115,2026-10-14,Vi,Jungle,Classée,True,3,1,4,192.0,14087.0,37,7.0,380.7,False,Victoire,10
+116,2026-10-14,Thresh,Support,Normale,False,1,2,6,58.0,12543.0,31,3.5,404.6,False,Défaite,10
+117,2026-10-14,Jinx,ADC,Classée,True,15,5,12,185.0,16635.0,32,5.4,519.8,True,Victoire,10
+118,2026-10-14,Lux,Mid,Normale,False,7,6,2,192.0,14076.0,34,1.5,414.0,False,Défaite,10
+119,2026-10-16,Garen,Top,Classée,True,13,1,12,160.0,16102.0,26,25.0,619.3,True,Victoire,10
+120,2026-10-16,Garen,Top,Normale,True,10,6,14,190.0,14613.0,26,4.0,562.0,True,Victoire,10
+121,2026-10-18,Caitlyn,ADC,Normale,True,8,0,9,227.0,15181.0,31,17.0,489.7,False,Victoire,10
+122,2026-10-19,Yasuo,Mid,Normale,True,5,5,14,225.0,16483.0,32,3.8,515.1,False,Victoire,10
+123,2026-10-21,Lux,Mid,Classée,False,10,5,12,305.0,18774.0,37,4.4,507.4,True,Défaite,10
+124,2026-10-22,Garen,Top,Normale,False,12,10,2,269.0,16903.0,32,1.4,528.2,True,Défaite,10
+125,2026-10-23,Garen,Top,Normale,True,11,0,13,197.0,16745.0,30,24.0,558.2,True,Victoire,10
+126,2026-10-24,Ahri,Mid,Normale,False,1,9,1,258.0,14355.0,32,0.22,448.6,False,Défaite,10
+127,2026-10-24,Ahri,Mid,Classée,True,8,6,5,255.0,15887.0,31,2.17,512.5,False,Victoire,10
+128,2026-10-24,Yasuo,Mid,Classée,True,5,0,12,165.0,13146.0,25,17.0,525.8,False,Victoire,10
+129,2026-10-25,Ahri,Mid,Normale,True,1,4,3,203.0,13527.0,35,1.0,386.5,False,Victoire,10
+130,2026-10-25,Thresh,Support,Classée,True,3,1,10,43.0,17123.0,36,13.0,475.6,False,Victoire,10
+131,2026-10-25,Lee Sin,Jungle,Classée,False,6,8,13,191.0,14820.0,31,2.38,478.1,False,Défaite,10
+132,2026-10-26,Lux,Mid,Classée,False,5,9,7,290.0,15114.0,38,1.33,397.7,False,Défaite,10
+133,2026-10-27,Vi,Jungle,Normale,True,11,2,15,171.0,20301.0,38,13.0,534.2,True,Victoire,10
+134,2026-10-27,Jinx,ADC,Classée,False,14,8,10,244.0,20115.0,41,3.0,490.6,True,Défaite,10
+135,2026-10-28,Ahri,Mid,Classée,False,14,6,2,157.0,14449.0,24,2.67,602.0,True,Défaite,10
+136,2026-10-28,Jinx,ADC,Classée,False,7,3,6,162.0,12110.0,26,4.33,465.8,False,Défaite,10
+137,2026-10-30,Ahri,Mid,Classée,True,11,2,3,190.0,15810.0,32,7.0,494.1,True,Victoire,10
+138,2026-10-31,Lux,Mid,Normale,True,6,3,13,174.0,13868.0,29,6.33,478.2,False,Victoire,10
+139,2026-11-02,Ahri,Mid,Classée,False,1,8,6,281.0,13282.0,35,0.88,379.5,False,Défaite,11
+140,2026-11-02,Thresh,Support,Classée,True,3,7,9,28.0,11278.0,26,1.71,433.8,False,Victoire,11
+141,2026-11-03,Ahri,Mid,Classée,True,9,2,12,222.0,14355.0,27,10.5,531.7,False,Victoire,11
+142,2026-11-04,Ahri,Mid,Classée,True,6,8,1,212.0,15537.0,38,0.88,408.9,False,Victoire,11
+143,2026-11-05,Ahri,Mid,Normale,True,13,10,6,242.0,17723.0,34,1.9,521.3,True,Victoire,11
+144,2026-11-07,Darius,Top,Normale,True,13,0,11,298.0,21565.0,40,24.0,539.1,True,Victoire,11
+145,2026-11-08,Caitlyn,ADC,Normale,False,12,8,14,225.0,16511.0,29,3.25,569.3,True,Défaite,11
+146,2026-11-08,Jinx,ADC,Classée,True,1,7,3,307.0,14817.0,38,0.57,389.9,False,Victoire,11
+147,2026-11-09,Thresh,Support,Classée,False,1,7,13,56.0,9182.0,21,2.0,437.2,False,Défaite,11
+148,2026-11-10,Thresh,Support,Classée,False,0,9,21,37.0,9776.0,21,2.33,465.5,False,Défaite,11
+149,2026-11-10,Vi,Jungle,Normale,True,3,4,15,144.0,12636.0,27,4.5,468.0,False,Victoire,11
+150,2026-11-11,Yasuo,Mid,Normale,True,11,3,10,213.0,16011.0,30,7.0,533.7,True,Victoire,11
