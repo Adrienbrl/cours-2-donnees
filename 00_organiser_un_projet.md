@@ -121,6 +121,14 @@ mkdir -p data/raw data/processed notebooks src
 
 `mkdir` crée des dossiers. L'option `-p` crée aussi les dossiers parents (`data`) et ne râle pas s'ils existent déjà.
 
+Git ne suit que des fichiers, jamais des dossiers vides. Pour que ces dossiers fassent partie du projet même vides, on place dans chacun un fichier vide nommé `.gitkeep` (un simple nom de convention) :
+
+```bash
+touch data/raw/.gitkeep data/processed/.gitkeep src/.gitkeep
+```
+
+`touch` crée un fichier vide.
+
 ### 3.3 Ajouter les dépendances
 
 ```bash
@@ -322,7 +330,7 @@ Bonne habitude : avant un commit, clique sur **Effacer toutes les sorties** (« 
 
 ---
 
-## 6. Récapitulatif : un nouveau projet en 8 commandes
+## 6. Récapitulatif : un nouveau projet en 9 commandes
 
 Pour tes prochains projets, voici toute la procédure, plus ces deux fichiers à créer à la main :
 
@@ -331,12 +339,20 @@ mkdir mon_projet && cd mon_projet
 uv init --bare --python 3.12
 uv python pin 3.12
 mkdir -p data/raw data/processed notebooks src
+touch data/raw/.gitkeep data/processed/.gitkeep src/.gitkeep
 uv add numpy pandas
 uv add --dev ipykernel
 git init -b main
 # créer .gitignore et README.md, puis :
 git add . && git commit -m "Initialisation du projet"
 ```
+
+Ce modèle est pensé pour un projet d'**analyse de données**. Pour un autre type de projet, garde la même logique et adapte deux lignes :
+
+- **l'arborescence** (`mkdir`) : `data/` et `notebooks/` ne servent que si tu as des données et des notebooks. Un script ou une petite application aura plutôt juste `src/` (le code) et `tests/` (les tests) ;
+- **les dépendances** (`uv add`) : ajoute les bibliothèques dont ce projet a besoin, par exemple `uv add requests` pour appeler une API. Et `ipykernel` seulement si tu utilises des notebooks.
+
+Le reste ne change jamais : `uv init`, la version de Python, `git init`, le `.gitignore`, le README et le premier commit.
 
 Et pour récupérer un projet existant (le tien sur un autre ordinateur, ou celui de quelqu'un d'autre) :
 
