@@ -1,0 +1,218 @@
+vente_id,date,magasin,jeu,genre,plateforme,quantite,prix_unitaire,note_client
+1,2026-01-06,Marseille,Hades II,Action,PS5,2,29.99,5
+2,2026-01-07,Marseille,Elden Ring,RPG,PC,2,37.49,4
+3,2026-01-09,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,1,59.99,4
+4,2026-01-10,Marseille,Hollow Knight,Plateforme,Switch,3,14.99,3
+5,2026-01-13,Lille,Zelda: Tears of the Kingdom,Aventure,Switch,4,59.99,3
+6,2026-01-16,Marseille,Elden Ring,RPG,PS5,2,49.99,4
+7,2026-01-18,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,8,59.99,4
+8,2026-01-18,Paris,Final Fantasy VII Rebirth,RPG,PC,3,44.99,5
+9,2026-01-19,Lyon,Animal Crossing,Simulation,Switch,2,49.99,5
+10,2026-01-19,Paris,Elden Ring,RPG,Xbox,1,49.99,5
+11,2026-01-20,Marseille,Mario Kart 8,Course,Switch,8,37.49,3
+12,2026-01-22,Paris,Hollow Knight,Plateforme,Switch,8,14.99,4
+13,2026-01-23,Lyon,EA Sports FC 26,Sport,Xbox,1,69.99,4
+14,2026-01-23,Lille,Zelda: Tears of the Kingdom,Aventure,Switch,3,59.99,4
+15,2026-01-23,Marseille,Hollow Knight,Plateforme,PC,8,14.99,4
+16,2026-01-24,Marseille,Elden Ring,RPG,PC,3,49.99,4
+17,2026-01-27,Lyon,Stardew Valley,Simulation,PC,2,10.49,5
+18,2026-01-28,Lyon,Stardew Valley,Simulation,PC,3,13.99,3
+19,2026-01-31,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,1,59.99,4
+20,2026-02-01,Marseille,Hades II,Action,PS5,1,22.49,
+21,2026-02-04,Marseille,EA Sports FC 26,Sport,Xbox,2,69.99,5
+22,2026-02-06,Lyon,Elden Ring,RPG,PC,8,49.99,5
+23,2026-02-07,Paris,Elden Ring,RPG,PC,3,37.49,
+24,2026-02-08,Paris,Stardew Valley,Simulation,Switch,1,13.99,2
+25,2026-02-11,Lille,Final Fantasy VII Rebirth,RPG,PS5,5,59.99,
+26,2026-02-13,Lyon,Street Fighter 6,Combat,PC,1,39.99,4
+27,2026-02-14,Marseille,Animal Crossing,Simulation,Switch,8,49.99,3
+28,2026-02-14,Lyon,EA Sports FC 26,Sport,Xbox,1,69.99,4
+29,2026-02-14,Lille,Mario Kart 8,Course,Switch,1,49.99,4
+30,2026-02-15,Paris,Mario Kart 8,Course,Switch,2,49.99,4
+31,2026-02-18,Lille,Street Fighter 6,Combat,Xbox,1,39.99,5
+32,2026-02-20,Paris,Final Fantasy VII Rebirth,RPG,PC,5,59.99,4
+33,2026-02-22,Paris,Final Fantasy VII Rebirth,RPG,PS5,8,59.99,5
+34,2026-02-23,Marseille,Final Fantasy VII Rebirth,RPG,PS5,2,59.99,2
+35,2026-02-24,Paris,Animal Crossing,Simulation,Switch,2,49.99,5
+36,2026-02-26,Lyon,Elden Ring,RPG,PS5,2,37.49,3
+37,2026-02-27,Lyon,Mario Kart 8,Course,Switch,2,49.99,5
+38,2026-03-01,Paris,Animal Crossing,Simulation,Switch,2,49.99,
+39,2026-03-02,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,2,59.99,5
+40,2026-03-03,Marseille,Hades II,Action,PS5,1,29.99,3
+41,2026-03-03,Lyon,Mario Kart 8,Course,Switch,2,49.99,5
+42,2026-03-04,Paris,EA Sports FC 26,Sport,PS5,1,69.99,5
+43,2026-03-06,Marseille,Elden Ring,RPG,PC,2,49.99,4
+44,2026-03-08,Paris,Final Fantasy VII Rebirth,RPG,PC,1,44.99,5
+45,2026-03-10,Paris,Hollow Knight,Plateforme,PC,3,14.99,5
+46,2026-03-12,Paris,Elden Ring,RPG,PC,5,37.49,3
+47,2026-03-12,Paris,Mario Kart 8,Course,Switch,1,37.49,
+48,2026-03-14,Lyon,Elden Ring,RPG,Xbox,4,49.99,5
+49,2026-03-16,Marseille,Hollow Knight,Plateforme,Switch,1,14.99,5
+50,2026-03-19,Lille,Stardew Valley,Simulation,PC,1,10.49,4
+51,2026-03-22,Lille,Elden Ring,RPG,PC,2,49.99,2
+52,2026-03-23,Lille,Elden Ring,RPG,PS5,1,49.99,4
+53,2026-03-26,Lille,Stardew Valley,Simulation,PC,3,10.49,5
+54,2026-03-27,Marseille,Stardew Valley,Simulation,PC,3,13.99,3
+55,2026-03-27,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,4,59.99,5
+56,2026-03-29,Lyon,Elden Ring,RPG,Xbox,2,37.49,5
+57,2026-03-31,Lyon,Animal Crossing,Simulation,Switch,2,37.49,5
+58,2026-04-03,Paris,Final Fantasy VII Rebirth,RPG,PS5,8,44.99,5
+59,2026-04-06,Lille,EA Sports FC 26,Sport,PS5,4,69.99,3
+60,2026-04-08,Marseille,Hollow Knight,Plateforme,Switch,4,14.99,4
+61,2026-04-11,Lyon,Elden Ring,RPG,PC,5,49.99,5
+62,2026-04-12,Lille,Final Fantasy VII Rebirth,RPG,PS5,1,59.99,5
+63,2026-04-14,Paris,Hades II,Action,PC,3,29.99,3
+64,2026-04-15,Paris,Elden Ring,RPG,Xbox,3,49.99,5
+65,2026-04-18,Lyon,Hollow Knight,Plateforme,Switch,1,14.99,2
+66,2026-04-19,Lyon,Street Fighter 6,Combat,Xbox,3,39.99,4
+67,2026-04-21,Marseille,Animal Crossing,Simulation,Switch,1,37.49,
+68,2026-04-23,Lille,Animal Crossing,Simulation,Switch,1,37.49,5
+69,2026-04-24,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,1,44.99,5
+70,2026-04-26,Lille,Zelda: Tears of the Kingdom,Aventure,Switch,2,59.99,5
+71,2026-04-27,Marseille,Elden Ring,RPG,PC,2,49.99,5
+72,2026-04-28,Paris,Hades II,Action,PS5,1,29.99,4
+73,2026-04-29,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,1,44.99,
+74,2026-04-30,Marseille,Zelda: Tears of the Kingdom,Aventure,Switch,4,44.99,5
+75,2026-05-02,Lille,Animal Crossing,Simulation,Switch,4,37.49,5
+76,2026-05-05,Paris,Hollow Knight,Plateforme,PC,4,14.99,
+77,2026-05-08,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,4,59.99,4
+78,2026-05-09,Lille,Final Fantasy VII Rebirth,RPG,PS5,4,44.99,4
+79,2026-05-12,Lille,Hades II,Action,PC,3,29.99,5
+80,2026-05-13,Lyon,Stardew Valley,Simulation,PC,5,13.99,5
+81,2026-05-16,Lyon,EA Sports FC 26,Sport,PS5,8,52.49,
+82,2026-05-16,Lyon,Mario Kart 8,Course,Switch,1,37.49,2
+83,2026-05-18,Lille,Animal Crossing,Simulation,Switch,5,49.99,2
+84,2026-05-21,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,1,59.99,5
+85,2026-05-23,Lille,Stardew Valley,Simulation,PC,3,13.99,4
+86,2026-05-24,Lyon,Street Fighter 6,Combat,PC,1,39.99,5
+87,2026-05-26,Lyon,Final Fantasy VII Rebirth,RPG,PS5,4,44.99,5
+88,2026-05-27,Lyon,EA Sports FC 26,Sport,Xbox,1,52.49,5
+89,2026-05-30,Paris,Mario Kart 8,Course,Switch,1,49.99,5
+90,2026-05-30,Paris,Mario Kart 8,Course,Switch,2,49.99,2
+91,2026-05-31,Lyon,Animal Crossing,Simulation,Switch,5,49.99,3
+92,2026-05-31,Lille,EA Sports FC 26,Sport,PS5,3,69.99,
+93,2026-06-01,Lyon,Final Fantasy VII Rebirth,RPG,PC,3,59.99,
+94,2026-06-04,Marseille,EA Sports FC 26,Sport,Xbox,2,69.99,
+95,2026-06-07,Paris,Hollow Knight,Plateforme,PC,3,14.99,4
+96,2026-06-09,Paris,Animal Crossing,Simulation,Switch,2,49.99,3
+97,2026-06-10,Paris,Final Fantasy VII Rebirth,RPG,PC,5,59.99,3
+98,2026-06-13,Lyon,Hades II,Action,Switch,3,29.99,
+99,2026-06-15,Paris,EA Sports FC 26,Sport,PS5,2,52.49,2
+100,2026-06-15,Marseille,Mario Kart 8,Course,Switch,4,49.99,2
+101,2026-06-17,Paris,EA Sports FC 26,Sport,PS5,4,69.99,5
+102,2026-06-18,Lyon,Street Fighter 6,Combat,PS5,8,39.99,5
+103,2026-06-18,Lyon,Stardew Valley,Simulation,PC,3,13.99,5
+104,2026-06-21,Paris,EA Sports FC 26,Sport,PS5,1,69.99,4
+105,2026-06-24,Lyon,Hades II,Action,PS5,1,29.99,4
+106,2026-06-25,Lille,EA Sports FC 26,Sport,Xbox,1,69.99,5
+107,2026-06-26,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,3,59.99,4
+108,2026-06-29,Paris,Final Fantasy VII Rebirth,RPG,PS5,1,59.99,5
+109,2026-06-29,Paris,Animal Crossing,Simulation,Switch,3,49.99,3
+110,2026-07-02,Marseille,Zelda: Tears of the Kingdom,Aventure,Switch,5,59.99,5
+111,2026-07-03,Paris,Mario Kart 8,Course,Switch,2,49.99,4
+112,2026-07-05,Paris,Elden Ring,RPG,Xbox,2,37.49,
+113,2026-07-05,Lyon,Mario Kart 8,Course,Switch,3,49.99,5
+114,2026-07-06,Lyon,Street Fighter 6,Combat,PS5,2,29.99,3
+115,2026-07-07,Lille,Stardew Valley,Simulation,PC,2,10.49,
+116,2026-07-07,Marseille,Mario Kart 8,Course,Switch,1,49.99,
+117,2026-07-10,Paris,Elden Ring,RPG,PC,2,49.99,3
+118,2026-07-13,Paris,Street Fighter 6,Combat,Xbox,1,29.99,2
+119,2026-07-13,Marseille,EA Sports FC 26,Sport,Xbox,1,69.99,4
+120,2026-07-16,Paris,EA Sports FC 26,Sport,Xbox,3,52.49,4
+121,2026-07-18,Lille,Street Fighter 6,Combat,PS5,3,39.99,5
+122,2026-07-21,Paris,EA Sports FC 26,Sport,PC,1,69.99,
+123,2026-07-21,Paris,Animal Crossing,Simulation,Switch,1,37.49,
+124,2026-07-22,Lyon,EA Sports FC 26,Sport,PC,3,69.99,3
+125,2026-07-24,Paris,Mario Kart 8,Course,Switch,3,37.49,3
+126,2026-07-25,Paris,EA Sports FC 26,Sport,Xbox,1,69.99,5
+127,2026-07-26,Lyon,Elden Ring,RPG,PS5,2,49.99,5
+128,2026-07-26,Marseille,Animal Crossing,Simulation,Switch,5,49.99,5
+129,2026-07-27,Paris,Mario Kart 8,Course,Switch,5,49.99,2
+130,2026-07-29,Paris,Mario Kart 8,Course,Switch,1,49.99,5
+131,2026-07-31,Lyon,Hollow Knight,Plateforme,PC,2,11.24,3
+132,2026-08-01,Paris,Mario Kart 8,Course,Switch,3,49.99,5
+133,2026-08-04,Lille,EA Sports FC 26,Sport,Xbox,4,52.49,
+134,2026-08-07,Lille,Animal Crossing,Simulation,Switch,2,49.99,2
+135,2026-08-09,Marseille,Mario Kart 8,Course,Switch,2,37.49,2
+136,2026-08-09,Lyon,Hades II,Action,Switch,1,29.99,2
+137,2026-08-10,Lille,Hades II,Action,PC,1,29.99,5
+138,2026-08-11,Lyon,Zelda: Tears of the Kingdom,Aventure,Switch,5,59.99,
+139,2026-08-12,Paris,EA Sports FC 26,Sport,PS5,3,69.99,5
+140,2026-08-15,Marseille,Mario Kart 8,Course,Switch,8,49.99,
+141,2026-08-17,Lille,Animal Crossing,Simulation,Switch,1,49.99,5
+142,2026-08-17,Paris,Hades II,Action,PC,1,22.49,4
+143,2026-08-20,Paris,Mario Kart 8,Course,Switch,1,49.99,5
+144,2026-08-22,Marseille,Animal Crossing,Simulation,Switch,1,49.99,
+145,2026-08-24,Paris,Elden Ring,RPG,Xbox,1,49.99,5
+146,2026-08-24,Lille,Zelda: Tears of the Kingdom,Aventure,Switch,1,59.99,5
+147,2026-08-27,Lyon,Street Fighter 6,Combat,PC,2,39.99,5
+148,2026-08-29,Lyon,Animal Crossing,Simulation,Switch,2,49.99,4
+149,2026-08-29,Paris,Final Fantasy VII Rebirth,RPG,PC,5,59.99,3
+150,2026-08-31,Paris,Hollow Knight,Plateforme,Switch,1,14.99,4
+151,2026-09-03,Paris,Mario Kart 8,Course,Switch,4,49.99,5
+152,2026-09-05,Marseille,Final Fantasy VII Rebirth,RPG,PS5,1,59.99,
+153,2026-09-07,Lyon,Hollow Knight,Plateforme,Switch,3,14.99,4
+154,2026-09-08,Paris,Mario Kart 8,Course,Switch,1,49.99,
+155,2026-09-11,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,2,59.99,4
+156,2026-09-13,Paris,Animal Crossing,Simulation,Switch,8,49.99,
+157,2026-09-13,Paris,Mario Kart 8,Course,Switch,8,49.99,2
+158,2026-09-14,Lille,EA Sports FC 26,Sport,Xbox,4,69.99,
+159,2026-09-17,Paris,EA Sports FC 26,Sport,Xbox,3,52.49,5
+160,2026-09-18,Lyon,EA Sports FC 26,Sport,PC,1,52.49,4
+161,2026-09-20,Paris,Animal Crossing,Simulation,Switch,3,49.99,3
+162,2026-09-20,Paris,Mario Kart 8,Course,Switch,1,49.99,3
+163,2026-09-22,Paris,Elden Ring,RPG,PC,4,49.99,2
+164,2026-09-23,Paris,EA Sports FC 26,Sport,PS5,3,52.49,3
+165,2026-09-23,Paris,Animal Crossing,Simulation,Switch,1,49.99,4
+166,2026-09-23,Paris,Hades II,Action,PS5,3,29.99,2
+167,2026-09-26,Lille,Mario Kart 8,Course,Switch,1,49.99,5
+168,2026-09-26,Lille,Hollow Knight,Plateforme,PC,2,14.99,3
+169,2026-09-27,Marseille,Animal Crossing,Simulation,Switch,3,49.99,5
+170,2026-09-27,Lille,Hollow Knight,Plateforme,Switch,1,14.99,5
+171,2026-09-28,Lille,EA Sports FC 26,Sport,PS5,4,69.99,5
+172,2026-10-01,Paris,Street Fighter 6,Combat,PC,5,29.99,2
+173,2026-10-04,Paris,Hades II,Action,Switch,1,22.49,5
+174,2026-10-07,Lille,Hollow Knight,Plateforme,PC,8,14.99,5
+175,2026-10-10,Lille,Animal Crossing,Simulation,Switch,2,49.99,
+176,2026-10-11,Marseille,Elden Ring,RPG,PC,1,49.99,5
+177,2026-10-14,Paris,Final Fantasy VII Rebirth,RPG,PC,4,59.99,2
+178,2026-10-15,Marseille,Hades II,Action,Switch,1,29.99,3
+179,2026-10-15,Lille,Stardew Valley,Simulation,Switch,2,10.49,4
+180,2026-10-17,Marseille,Mario Kart 8,Course,Switch,1,49.99,3
+181,2026-10-18,Marseille,Animal Crossing,Simulation,Switch,4,49.99,4
+182,2026-10-20,Lyon,Elden Ring,RPG,Xbox,4,49.99,5
+183,2026-10-22,Paris,Mario Kart 8,Course,Switch,3,49.99,4
+184,2026-10-24,Paris,EA Sports FC 26,Sport,PS5,3,69.99,3
+185,2026-10-27,Lille,Street Fighter 6,Combat,Xbox,1,39.99,4
+186,2026-10-27,Lyon,Mario Kart 8,Course,Switch,2,49.99,3
+187,2026-10-27,Lille,Mario Kart 8,Course,Switch,1,49.99,2
+188,2026-10-28,Paris,Final Fantasy VII Rebirth,RPG,PC,3,44.99,5
+189,2026-10-29,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,3,59.99,
+190,2026-10-29,Lille,Street Fighter 6,Combat,PC,1,39.99,5
+191,2026-11-01,Marseille,Mario Kart 8,Course,Switch,2,49.99,3
+192,2026-11-02,Lille,Hades II,Action,PC,1,29.99,4
+193,2026-11-03,Lyon,Elden Ring,RPG,PS5,3,49.99,3
+194,2026-11-04,Marseille,Elden Ring,RPG,PC,1,49.99,3
+195,2026-11-06,Paris,Hollow Knight,Plateforme,PC,1,14.99,4
+196,2026-11-09,Lille,EA Sports FC 26,Sport,Xbox,3,69.99,
+197,2026-11-10,Paris,EA Sports FC 26,Sport,PC,5,69.99,5
+198,2026-11-11,Paris,Hades II,Action,Switch,8,29.99,5
+199,2026-11-11,Marseille,EA Sports FC 26,Sport,PC,3,69.99,4
+200,2026-11-11,Marseille,Zelda: Tears of the Kingdom,Aventure,Switch,2,44.99,5
+201,2026-11-12,Paris,Stardew Valley,Simulation,Switch,3,13.99,
+202,2026-11-12,Paris,Zelda: Tears of the Kingdom,Aventure,Switch,1,59.99,5
+203,2026-11-14,Marseille,Stardew Valley,Simulation,PC,1,13.99,2
+204,2026-11-15,Lille,Mario Kart 8,Course,Switch,3,49.99,5
+205,2026-11-16,Paris,Elden Ring,RPG,Xbox,1,49.99,5
+206,2026-11-17,Marseille,Elden Ring,RPG,Xbox,3,49.99,3
+207,2026-11-18,Lille,EA Sports FC 26,Sport,PC,5,52.49,5
+208,2026-11-19,Lille,Animal Crossing,Simulation,Switch,5,49.99,2
+209,2026-11-21,Marseille,Stardew Valley,Simulation,PC,1,13.99,5
+210,2026-11-21,Paris,Final Fantasy VII Rebirth,RPG,PS5,1,59.99,2
+211,2026-11-21,Paris,Final Fantasy VII Rebirth,RPG,PS5,3,59.99,3
+212,2026-11-22,Lille,Elden Ring,RPG,PS5,1,37.49,4
+213,2026-11-23,Paris,EA Sports FC 26,Sport,PC,3,69.99,4
+214,2026-11-25,Paris,Hades II,Action,PS5,2,29.99,3
+215,2026-11-27,Lyon,Elden Ring,RPG,PS5,2,49.99,5
+216,2026-11-28,Lyon,Animal Crossing,Simulation,Switch,3,49.99,
+217,2026-11-30,Lille,Stardew Valley,Simulation,PC,3,13.99,5
